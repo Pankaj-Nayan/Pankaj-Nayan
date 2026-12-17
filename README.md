@@ -28,8 +28,8 @@
   Exploring Spring AI, Agentic AI, Cloud Engineering and System Design.
   <br/><br/>
   Open to collaborating on interesting software and open-source projects.
-  <br/><br/>
-  Focused on continuous learning and building real-world applications.
+  
+  
 </p>
 
 ---
