@@ -3,7 +3,7 @@
 <h3 align="center">CSBS Undergraduate | Java Backend Developer | AI & Cloud Engineering</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7C843&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Working+With+Agentic+AI;Learning+System+Design+%26+Cloud;Turning+Ideas+Into+Working+Software" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Working+With+Agentic+AI;Learning+System+Design+%26+Cloud;Turning+Ideas+Into+Working+Software" />
 </p>
 
 <p align="center">
@@ -25,21 +25,15 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" />
 </p>
-<p align="center">
-  Spring • Spring Boot • Hibernate
-</p>
 
 <h3 align="center">Databases</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis&theme=dark" />
 </p>
 
-<h3 align="center">Microservices</h3>
+<h3 align="center">Tools & Platforms</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=spring&theme=dark" />
-</p>
-<p align="center">
-  Spring Cloud • Eureka • OpenFeign • API Gateway
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux,maven&theme=dark" />
 </p>
 
 <h3 align="center">Cloud & Messaging</h3>
@@ -52,9 +46,9 @@
   <img src="https://skillicons.dev/icons?i=docker,jenkins,ansible,terraform&theme=dark" />
 </p>
 
-<h3 align="center">Tools & Platforms</h3>
+<h3 align="center">Microservices</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux,maven&theme=dark" />
+  Spring Cloud • Eureka • OpenFeign • API Gateway
 </p>
 
 ---
