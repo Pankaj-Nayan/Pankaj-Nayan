@@ -61,36 +61,22 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-42%20hrs%201%20min-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 ? Used in GitHub's Storage 
- > 
-> 🏆 615 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 8 Public Repositories 
- > 
-> 🔑 0 Private Repositories 
- > 
 **I'm an Early 🐤** 
 
 ```text
 🌞 Morning                1112 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-🌆 Daytime                3087 commits        ███████████░░░░░░░░░░░░░░   42.12 % 
-🌃 Evening                1735 commits        ██████░░░░░░░░░░░░░░░░░░░   23.67 % 
+🌆 Daytime                3087 commits        ███████████░░░░░░░░░░░░░░   42.11 % 
+🌃 Evening                1737 commits        ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
 🌙 Night                  1395 commits        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
 Monday                   353 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-Tuesday                  2518 commits        █████████░░░░░░░░░░░░░░░░   34.36 % 
-Wednesday                1245 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-Thursday                 1999 commits        ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-Friday                   622 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
+Tuesday                  2520 commits        █████████░░░░░░░░░░░░░░░░   34.37 % 
+Wednesday                1245 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+Thursday                 1999 commits        ███████░░░░░░░░░░░░░░░░░░   27.27 % 
+Friday                   622 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
 Saturday                 580 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
 Sunday                   12 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 ```
@@ -99,68 +85,15 @@ Sunday                   12 commits          ░░░░░░░░░░░�
 📊 **This Week I Spent My Time On** 
 
 ```text
-🕑︎ Time Zone: Asia/Kolkata
-
 💬 Programming Languages: 
 Java                     4 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
 TypeScript               4 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
 Markdown                 3 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   18.06 % 
 Text                     3 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
 CSS                      2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-
-🔥 Editors: 
-Claude Code              20 hrs 15 mins      ███████████████████████░░   91.78 % 
-IntelliJ IDEA            1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-
-🐱‍💻 Projects: 
-Niva                     17 hrs 24 mins      ████████████████████░░░░░   78.81 % 
-Dwarapala                3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
-Mucix                    1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
-Splitixy                 17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
-
-💻 Operating System: 
-Windows                  22 hrs 4 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 21 hrs 30 mins (97.4%)
-
-✍️ 45,959 lines written by AI, 204 lines written by hand (99.56% AI-written)
-
-🔤 10,556,800 Input Tokens, 3,131,353 Output Tokens
-
-💵 $236.54 Estimated AI Cost This Week
-
-🧠 19 AI Sessions, 107 AI Prompts
-
-Opus                     48,123 lines        █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.56% of written lines came from AI
-📚 Verbose Prompter — average 2,514 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.42% of changed lines were hand-edited
-```
-
-**I Mostly Code in Java** 
-
-```text
-Java                     6 repos             ███████████████████░░░░░░   75.00 % 
-Python                   1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-TypeScript               1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
 ```
 
 
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/Pankaj-Nayan/Pankaj-Nayan/main/assets/bar_graph.png)
-
-
- Last Updated on 29/12/2026 13:40:31 UTC
 <!--END_SECTION:waka-->
 
 </div>
