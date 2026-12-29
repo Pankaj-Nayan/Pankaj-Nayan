@@ -97,14 +97,7 @@ CSS                      2 hrs 8 mins        ██░░░░░░░░░�
 </div>
 
 ---
-<h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img src="https://gitshine.com/api?username=Pankaj-Nayan&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://gitshine.com/api/top-langs/?username=Pankaj-Nayan&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
----
 
 <h2 align="center">🔥 Contributions</h2>
 
