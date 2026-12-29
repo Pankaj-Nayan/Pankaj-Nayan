@@ -61,7 +61,6 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-42%20hrs%201%20min-blue?style=flat)
 
-**I'm an Early 🐤** 
 
 ```text
 🌞 Morning                1112 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
@@ -69,7 +68,6 @@
 🌃 Evening                1737 commits        ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
 🌙 Night                  1395 commits        █████░░░░░░░░░░░░░░░░░░░░   19.03 % 
 ```
-📅 **I'm Most Productive on Tuesday** 
 
 ```text
 Monday                   353 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
