@@ -52,6 +52,16 @@
 </p>
 
 ---
+<h2 align="center">⏱️ Coding Activity</h2>
+
+<div align="center">
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+</div>
+
+---
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
